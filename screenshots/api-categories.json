@@ -1,0 +1,32 @@
+{
+    "categories": [
+        {
+            "id": "cmocnwlrw0006fewxhmnvxq8p",
+            "name": "Books",
+            "slug": "books",
+            "description": "Physical and digital books",
+            "createdAt": "2026-04-24T08:42:12.668Z"
+        },
+        {
+            "id": "cmocnwlrm0004fewx83d5kq86",
+            "name": "Clothing",
+            "slug": "clothing",
+            "description": "Apparel and accessories",
+            "createdAt": "2026-04-24T08:42:12.658Z"
+        },
+        {
+            "id": "cmocnwlrh0003fewx96sxzmbs",
+            "name": "Electronics",
+            "slug": "electronics",
+            "description": " gadgets and devices",
+            "createdAt": "2026-04-24T08:42:12.653Z"
+        },
+        {
+            "id": "cmocnwlrr0005fewx5t9kbloq",
+            "name": "Home & Living",
+            "slug": "home-living",
+            "description": "Home decor and furniture",
+            "createdAt": "2026-04-24T08:42:12.663Z"
+        }
+    ]
+}

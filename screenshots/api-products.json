@@ -1,0 +1,210 @@
+{
+    "products": [
+        {
+            "id": "cmocnwls10007fewxaimrp42p",
+            "name": "Wireless Bluetooth Headphones",
+            "slug": "wireless-bluetooth-headphones",
+            "description": "Premium noise-cancelling over-ear headphones with 30-hour battery life.",
+            "price": 149.99,
+            "stock": 45,
+            "imageUrl": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&auto=format&fit=crop",
+            "categoryId": "cmocnwlrh0003fewx96sxzmbs",
+            "isActive": true,
+            "createdAt": "2026-04-24T08:42:12.673Z",
+            "updatedAt": "2026-04-24T08:42:12.673Z",
+            "category": {
+                "id": "cmocnwlrh0003fewx96sxzmbs",
+                "name": "Electronics",
+                "slug": "electronics",
+                "description": " gadgets and devices",
+                "createdAt": "2026-04-24T08:42:12.653Z"
+            }
+        },
+        {
+            "id": "cmocnwls10008fewxf4ey9h3v",
+            "name": "Smart Fitness Watch",
+            "slug": "smart-fitness-watch",
+            "description": "Track your workouts, heart rate, and sleep with this advanced fitness tracker.",
+            "price": 199.99,
+            "stock": 30,
+            "imageUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&auto=format&fit=crop",
+            "categoryId": "cmocnwlrh0003fewx96sxzmbs",
+            "isActive": true,
+            "createdAt": "2026-04-24T08:42:12.673Z",
+            "updatedAt": "2026-04-24T08:42:12.673Z",
+            "category": {
+                "id": "cmocnwlrh0003fewx96sxzmbs",
+                "name": "Electronics",
+                "slug": "electronics",
+                "description": " gadgets and devices",
+                "createdAt": "2026-04-24T08:42:12.653Z"
+            }
+        },
+        {
+            "id": "cmocnwls10009fewxgv32653f",
+            "name": "Organic Cotton T-Shirt",
+            "slug": "organic-cotton-t-shirt",
+            "description": "Comfortable, sustainable, and stylish everyday wear.",
+            "price": 29.99,
+            "stock": 120,
+            "imageUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500&auto=format&fit=crop",
+            "categoryId": "cmocnwlrm0004fewx83d5kq86",
+            "isActive": true,
+            "createdAt": "2026-04-24T08:42:12.673Z",
+            "updatedAt": "2026-04-24T08:42:12.673Z",
+            "category": {
+                "id": "cmocnwlrm0004fewx83d5kq86",
+                "name": "Clothing",
+                "slug": "clothing",
+                "description": "Apparel and accessories",
+                "createdAt": "2026-04-24T08:42:12.658Z"
+            }
+        },
+        {
+            "id": "cmocnwls1000afewxhxlutuy1",
+            "name": "Denim Jacket",
+            "slug": "denim-jacket",
+            "description": "Classic blue denim jacket with modern fit and durable construction.",
+            "price": 89.99,
+            "stock": 25,
+            "imageUrl": "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=500&auto=format&fit=crop",
+            "categoryId": "cmocnwlrm0004fewx83d5kq86",
+            "isActive": true,
+            "createdAt": "2026-04-24T08:42:12.673Z",
+            "updatedAt": "2026-04-24T08:42:12.673Z",
+            "category": {
+                "id": "cmocnwlrm0004fewx83d5kq86",
+                "name": "Clothing",
+                "slug": "clothing",
+                "description": "Apparel and accessories",
+                "createdAt": "2026-04-24T08:42:12.658Z"
+            }
+        },
+        {
+            "id": "cmocnwls1000bfewxl0r526jt",
+            "name": "Ceramic Coffee Mug Set",
+            "slug": "ceramic-coffee-mug-set",
+            "description": "Set of 4 handcrafted ceramic mugs, microwave and dishwasher safe.",
+            "price": 34.99,
+            "stock": 60,
+            "imageUrl": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=500&auto=format&fit=crop",
+            "categoryId": "cmocnwlrr0005fewx5t9kbloq",
+            "isActive": true,
+            "createdAt": "2026-04-24T08:42:12.673Z",
+            "updatedAt": "2026-04-24T08:42:12.673Z",
+            "category": {
+                "id": "cmocnwlrr0005fewx5t9kbloq",
+                "name": "Home & Living",
+                "slug": "home-living",
+                "description": "Home decor and furniture",
+                "createdAt": "2026-04-24T08:42:12.663Z"
+            }
+        },
+        {
+            "id": "cmocnwls1000cfewx24ztuu0z",
+            "name": "Scented Candle Collection",
+            "slug": "scented-candle-collection",
+            "description": "Set of 3 luxury soy candles with calming essential oil blends.",
+            "price": 44.99,
+            "stock": 40,
+            "imageUrl": "https://images.unsplash.com/photo-1602826511473-1f782602961f?w=500&auto=format&fit=crop",
+            "categoryId": "cmocnwlrr0005fewx5t9kbloq",
+            "isActive": true,
+            "createdAt": "2026-04-24T08:42:12.673Z",
+            "updatedAt": "2026-04-24T08:42:12.673Z",
+            "category": {
+                "id": "cmocnwlrr0005fewx5t9kbloq",
+                "name": "Home & Living",
+                "slug": "home-living",
+                "description": "Home decor and furniture",
+                "createdAt": "2026-04-24T08:42:12.663Z"
+            }
+        },
+        {
+            "id": "cmocnwls1000dfewxjflddzhu",
+            "name": "The Art of Programming",
+            "slug": "the-art-of-programming",
+            "description": "Comprehensive guide to software engineering best practices.",
+            "price": 54.99,
+            "stock": 15,
+            "imageUrl": "https://images.unsplash.com/photo-1532012197267-da84d127e765?w=500&auto=format&fit=crop",
+            "categoryId": "cmocnwlrw0006fewxhmnvxq8p",
+            "isActive": true,
+            "createdAt": "2026-04-24T08:42:12.673Z",
+            "updatedAt": "2026-04-24T08:42:12.673Z",
+            "category": {
+                "id": "cmocnwlrw0006fewxhmnvxq8p",
+                "name": "Books",
+                "slug": "books",
+                "description": "Physical and digital books",
+                "createdAt": "2026-04-24T08:42:12.668Z"
+            }
+        },
+        {
+            "id": "cmocnwls1000efewxk6pas7i4",
+            "name": "Design Patterns Explained",
+            "slug": "design-patterns-explained",
+            "description": "Learn the fundamental patterns shaping modern software architecture.",
+            "price": 42.99,
+            "stock": 22,
+            "imageUrl": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=500&auto=format&fit=crop",
+            "categoryId": "cmocnwlrw0006fewxhmnvxq8p",
+            "isActive": true,
+            "createdAt": "2026-04-24T08:42:12.673Z",
+            "updatedAt": "2026-04-24T08:42:12.673Z",
+            "category": {
+                "id": "cmocnwlrw0006fewxhmnvxq8p",
+                "name": "Books",
+                "slug": "books",
+                "description": "Physical and digital books",
+                "createdAt": "2026-04-24T08:42:12.668Z"
+            }
+        },
+        {
+            "id": "cmocnwls1000ffewxsbv343qo",
+            "name": "Portable Mechanical Keyboard",
+            "slug": "portable-mechanical-keyboard",
+            "description": "Compact 60% mechanical keyboard with hot-swappable switches.",
+            "price": 119.99,
+            "stock": 18,
+            "imageUrl": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=500&auto=format&fit=crop",
+            "categoryId": "cmocnwlrh0003fewx96sxzmbs",
+            "isActive": true,
+            "createdAt": "2026-04-24T08:42:12.673Z",
+            "updatedAt": "2026-04-24T08:42:12.673Z",
+            "category": {
+                "id": "cmocnwlrh0003fewx96sxzmbs",
+                "name": "Electronics",
+                "slug": "electronics",
+                "description": " gadgets and devices",
+                "createdAt": "2026-04-24T08:42:12.653Z"
+            }
+        },
+        {
+            "id": "cmocnwls1000gfewx0oikqz2j",
+            "name": "Ultra HD Webcam",
+            "slug": "ultra-hd-webcam",
+            "description": "4K webcam with auto-focus and noise-reduction microphone.",
+            "price": 79.99,
+            "stock": 35,
+            "imageUrl": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=500&auto=format&fit=crop",
+            "categoryId": "cmocnwlrh0003fewx96sxzmbs",
+            "isActive": true,
+            "createdAt": "2026-04-24T08:42:12.673Z",
+            "updatedAt": "2026-04-24T08:42:12.673Z",
+            "category": {
+                "id": "cmocnwlrh0003fewx96sxzmbs",
+                "name": "Electronics",
+                "slug": "electronics",
+                "description": " gadgets and devices",
+                "createdAt": "2026-04-24T08:42:12.653Z"
+            }
+        }
+    ],
+    "pagination": {
+        "page": 1,
+        "limit": 12,
+        "total": 10,
+        "totalPages": 1
+    }
+}
